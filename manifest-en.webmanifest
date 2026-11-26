@@ -1,0 +1,39 @@
+{
+  "name": "Nahum Study Notes",
+  "short_name": "Nahum Notes",
+  "description": "Nahum, all three chapters: verse-by-verse exposition from the original, sermon manuscripts, teaching lessons and 321 life application.",
+  "id": "/321nahum/en.html",
+  "start_url": "./en.html",
+  "lang": "en",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0B2A5B",
+  "theme_color": "#1F4D3D",
+  "dir": "ltr",
+  "categories": [
+    "books",
+    "education",
+    "lifestyle"
+  ],
+  "icons": [
+    {
+      "src": "./icon-en-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-en-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-en-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "scope": "./"
+}
