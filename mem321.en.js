@@ -8,7 +8,7 @@ const MEM_BANK = {
        keys: [["Attack", "He who dashes in pieces has come up against Nineveh", "2:1–7"], ["Empty", "Her people flee away; Nineveh is empty, void, and waste", "2:8–10"], ["Foe", "Yahweh of Armies says: I am against you", "2:11–13"]],
        pic: "A great city with high walls, its gates burst open by a flood; the lions’ den in the city is already empty, and in the sky a hand is stretched out toward the city." },
   3: { ask: ["The prophet cries “Woe!” Which city does he mean?", 1, 1], cloze: ["the evil you have done", "constantly"],
-       keys: [["Woe", "Woe to the bloody city, all full of lies!", "3:1–7"], ["Alone", "No-Amon had helpers, yet she was carried away; Nineveh too will seek a stronghold, and her fortresses will fall", "3:8–13"], ["Wound", "The shepherds slumber, and there is no healing the wound", "3:14–19"]],
+       keys: [["Woe", "Woe to the bloody city, all full of lies!", "3:1–7"], ["Alone", "No-Amon had helpers, yet she was carried away; Nineveh too will seek a stronghold, and her fortresses will fall", "3:7–13"], ["Wound", "The shepherds slumber, and there is no healing the wound", "3:14–19"]],
        pic: "A huge city wall falls at a single shake, like figs from a tree; outside the city a shepherd lies asleep, and the flock is scattered over the mountains with no one to gather them." }
 };
 const MEM_TIPS = [
